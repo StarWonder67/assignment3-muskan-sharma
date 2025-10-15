@@ -1,0 +1,12 @@
+2025-10-10 00:11:37,921 INFO    MainThread:93239 [wandb_setup.py:_flush():81] Current SDK version is 0.22.2
+2025-10-10 00:11:37,921 INFO    MainThread:93239 [wandb_setup.py:_flush():81] Configure stats pid to 93239
+2025-10-10 00:11:37,921 INFO    MainThread:93239 [wandb_setup.py:_flush():81] Loading settings from /Users/muskansh/.config/wandb/settings
+2025-10-10 00:11:37,921 INFO    MainThread:93239 [wandb_setup.py:_flush():81] Loading settings from /Users/muskansh/Desktop/IIIT-Hyd/assignment-3-StarWonder67/wandb/settings
+2025-10-10 00:11:37,921 INFO    MainThread:93239 [wandb_setup.py:_flush():81] Loading settings from environment variables
+2025-10-10 00:11:37,921 INFO    MainThread:93239 [wandb_init.py:setup_run_log_directory():705] Logging user logs to /Users/muskansh/Desktop/IIIT-Hyd/assignment-3-StarWonder67/wandb/run-20251010_001137-pbziulrr/logs/debug.log
+2025-10-10 00:11:37,921 INFO    MainThread:93239 [wandb_init.py:setup_run_log_directory():706] Logging internal logs to /Users/muskansh/Desktop/IIIT-Hyd/assignment-3-StarWonder67/wandb/run-20251010_001137-pbziulrr/logs/debug-internal.log
+2025-10-10 00:11:37,921 INFO    MainThread:93239 [wandb_init.py:monkeypatch_ipython():624] configuring jupyter hooks <wandb.sdk.wandb_init._WandbInit object at 0x12492f3e0>
+2025-10-10 00:11:37,921 INFO    MainThread:93239 [wandb_init.py:init():832] calling init triggers
+2025-10-10 00:11:37,921 INFO    MainThread:93239 [wandb_init.py:init():837] wandb.init called with sweep_config: {}
+config: {'learning_rate': 0.001, 'epochs': 100, 'batch_size': 32, 'grad_accumulation_steps': 2, 'patience': 10, 'rel_loss_threshold': 0.01, '_wandb': {}}
+2025-10-10 00:11:37,921 INFO    MainThread:93239 [wandb_init.py:init():880] starting backend
